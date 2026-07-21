@@ -1,16 +1,64 @@
-# React + Vite
+# Netflix Clone (React)
 
-This template provides a minimal setup to get React working in Vite with HMR and some ESLint rules.
+A Netflix-style movie browsing app built with React and Vite. Search a catalog of movies by name, genre, director, or cast, and click a card to view details in a modal.
 
-Currently, two official plugins are available:
+## Features
 
-- [@vitejs/plugin-react](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react) uses [Oxc](https://oxc.rs)
-- [@vitejs/plugin-react-swc](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react-swc) uses [SWC](https://swc.rs/)
+- Live search across movie name, genre, director, and cast
+- Responsive movie grid with poster cards
+- Detail modal for the selected movie
+- "No movies found" state when a search yields no results
 
-## React Compiler
+## Tech Stack
 
-The React Compiler is not enabled on this template because of its impact on dev & build performances. To add it, see [this documentation](https://react.dev/learn/react-compiler/installation).
+- [React 19](https://react.dev/)
+- [Vite](https://vite.dev/) for dev server and build
+- [ESLint](https://eslint.org/) for linting
 
-## Expanding the ESLint configuration
+## Getting Started
 
-If you are developing a production application, we recommend using TypeScript with type-aware lint rules enabled. Check out the [TS template](https://github.com/vitejs/vite/tree/main/packages/create-vite/template-react-ts) for information on how to integrate TypeScript and [`typescript-eslint`](https://typescript-eslint.io) in your project.
+Install dependencies:
+
+```bash
+npm install
+```
+
+Run the dev server:
+
+```bash
+npm run dev
+```
+
+Build for production:
+
+```bash
+npm run build
+```
+
+Preview the production build:
+
+```bash
+npm run preview
+```
+
+Lint the project:
+
+```bash
+npm run lint
+```
+
+## Project Structure
+
+```
+src/
+├── App.jsx              # Main app: search state and movie grid
+├── App.css
+├── index.css
+├── main.jsx             # React entry point
+├── components/
+│   ├── MovieCard.jsx    # Movie poster card
+│   └── MovieModal.jsx   # Movie detail modal
+├── data/
+│   └── movies.js        # Movie data source
+└── assets/              # Images (hero, icons)
+```
