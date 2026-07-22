@@ -2,14 +2,14 @@ function MovieModal({ movie, onClose }) {
 
   return (
 
-    <div className="modal" onClick={onClose}>
+    <div className="modal" onClick={onClose}> //on clicking the modal will close the modal and set the value of selected movie to null
 
       <div
         className="modal-content"
         onClick={(e) => e.stopPropagation()}
       >
 
-        <span className="close" onClick={onClose}>
+        <span className="close" onClick={onClose}> //on clicking the close button will close the modal and set the value of selected movie to null
           &times;
         </span>
 
